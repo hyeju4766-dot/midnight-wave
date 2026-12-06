@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIDNIGHT WAVE 2027 | 메인</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 메뉴바 (모든 페이지 공통) -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">MIDNIGHT WAVE 2027</a>
+      <nav>
+        <ul class="nav">
+          <li><a href="lineup.html">LINE UP</a></li>
+          <li><a href="timetable.html">TIME TABLE</a></li>
+          <li><a href="ticket.html">TICKET</a></li>
+          <li><a href="location.html">LOCATION</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 첫 화면 -->
+  <section class="hero">
+    <p>SUMMER NIGHT MUSIC FESTIVAL</p>
+    <h1 class="hero-title">MIDNIGHT WAVE<br>2027</h1>
+    <p>2027. 7. 30 (금) ~ 8. 1 (일) · 부산 광안리 해변 특설무대</p>
+    <a href="ticket.html" class="btn">티켓 예매하기</a>
+  </section>
+
+  <main class="container">
+    <!-- 카운트다운: 숫자는 script.js가 채움 -->
+    <h2 class="section-title">COUNTDOWN</h2>
+    <div class="countdown">
+      <div class="count-box"><strong id="days">0</strong>DAYS</div>
+      <div class="count-box"><strong id="hours">0</strong>HOURS</div>
+      <div class="count-box"><strong id="minutes">0</strong>MINUTES</div>
+      <div class="count-box"><strong id="seconds">0</strong>SECONDS</div>
+    </div>
+
+    <!-- 대표 출연자: 누르면 라인업의 그 날짜로 이동 -->
+    <h2 class="section-title">HEADLINERS</h2>
+    <div class="headliner-list">
+      <a href="lineup.html#day1" class="headliner">
+        <div class="photo">ZICO</div>
+        <p>DAY 1 · 지코</p>
+      </a>
+      <a href="lineup.html#day2" class="headliner">
+        <div class="photo">DAY6</div>
+        <p>DAY 2 · DAY6</p>
+      </a>
+      <a href="lineup.html#day3" class="headliner">
+        <div class="photo">PSY</div>
+        <p>DAY 3 · 싸이</p>
+      </a>
+    </div>
+    <div class="center">
+      <a href="lineup.html" class="btn">전체 라인업 보기</a>
+    </div>
+
+    <!-- 작년 하이라이트 영상 자리 -->
+    <h2 class="section-title">2026 HIGHLIGHT</h2>
+    <div class="video-box">▶ 2026 하이라이트 영상</div>
+  </main>
+
+  <!-- 푸터 (모든 페이지 공통) -->
+  <footer class="footer">
+    <div class="container">
+      <p>MIDNIGHT WAVE 2027 · 2027. 7. 30 ~ 8. 1 · 부산 광안리 해변 특설무대</p>
+      <p>과제용으로 만든 가상 페스티벌 사이트입니다.</p>
+      <a href="#top" class="btn">맨 위로</a>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+
+</body>
+</html>
