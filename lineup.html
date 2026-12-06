@@ -9,7 +9,8 @@
 </head>
 <body>
 
-  <!-- 메뉴바 (모든 페이지 공통) -->
+  <!-- 메뉴바: 모든 페이지에 똑같이 복사해서 넣음. a 태그의 href에 적힌 html 파일로 이동한다.
+       로고를 누르면 메인(index.html)으로, 지금 페이지의 메뉴에는 class="active"를 붙여 밑줄로 표시 -->
   <header class="header">
     <div class="container">
       <a href="index.html" class="logo">MIDNIGHT WAVE 2027</a>
@@ -34,7 +35,8 @@
       <a href="#day3" class="btn">DAY 3</a>
     </div>
 
-    <!-- 카드: 앞면(사진, 이름) / 뒷면(소개, 대표곡) -->
+    <!-- DAY 버튼은 href="#day1"처럼 같은 페이지 안의 날짜 제목(id)으로 이동
+         카드: 앞면(사진, 이름)과 뒷면(소개, 대표곡)을 겹쳐 놓고, 마우스를 올리면 CSS로 뒤집힘 -->
     <h2 id="day1" class="day-title">DAY 1 · 7. 30 (금)</h2>
     <div class="card-grid">
       <div class="flip-card">
@@ -172,7 +174,7 @@
     </div>
   </main>
 
-  <!-- 푸터 (모든 페이지 공통) -->
+  <!-- 푸터: 모든 페이지 맨 아래. href="#top"은 같은 페이지의 맨 위로 이동 -->
   <footer class="footer">
     <div class="container">
       <p>MIDNIGHT WAVE 2027 · 2027. 7. 30 ~ 8. 1 · 부산 광안리 해변 특설무대</p>

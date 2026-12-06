@@ -9,7 +9,8 @@
 </head>
 <body>
 
-  <!-- 메뉴바 (모든 페이지 공통) -->
+  <!-- 메뉴바: 모든 페이지에 똑같이 복사해서 넣음. a 태그의 href에 적힌 html 파일로 이동한다.
+       로고를 누르면 메인(index.html)으로, 지금 페이지의 메뉴에는 class="active"를 붙여 밑줄로 표시 -->
   <header class="header">
     <div class="container">
       <a href="index.html" class="logo">MIDNIGHT WAVE 2027</a>
@@ -29,7 +30,7 @@
     <h1 class="page-title">FAQ</h1>
     <p class="page-desc">질문을 누르면 답변이 펼쳐집니다.</p>
 
-    <!-- details: 누르면 펼쳐지고 다시 누르면 접힘 -->
+    <!-- details + summary: summary(질문)를 누르면 안의 답변이 펼쳐지고 다시 누르면 접힘. 자바스크립트 없이 HTML만으로 됨 -->
     <details id="reentry">
       <summary>Q. 재입장이 가능한가요?</summary>
       <p>네. 입장 팔찌를 차고 있으면 당일에는 다시 들어올 수 있습니다.</p>
@@ -48,7 +49,7 @@
     </details>
   </main>
 
-  <!-- 푸터 (모든 페이지 공통) -->
+  <!-- 푸터: 모든 페이지 맨 아래. href="#top"은 같은 페이지의 맨 위로 이동 -->
   <footer class="footer">
     <div class="container">
       <p>MIDNIGHT WAVE 2027 · 2027. 7. 30 ~ 8. 1 · 부산 광안리 해변 특설무대</p>
